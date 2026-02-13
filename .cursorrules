@@ -1,0 +1,8 @@
+# ConsultAI — Project rules
+
+- **Vertical AI-native industrial cost reduction.** Obelisk model: lean expert layer + AI agents; outcome-based automation.
+- **RAG-first / Source of Truth:** The `knowledge_base/` directory and vector store (ChromaDB) are the Source of Truth. Always search this data before answering; no recommendation or number without traceable evidence. Use `scripts/search_knowledge.py` or API `GET /verify/retrieve` and ingest via `POST /ingest/file` or `POST /ingest/path` or `scripts/ingest_knowledge_base.py`.
+- **Backend:** Python 3.11+. FastAPI for API; agents in `backend/agents`, RAG in `backend/rag`, ingestion in `backend/rag/ingest`. Run from `backend` with `PYTHONPATH=.` so imports are `core.*`, `rag.*`, `agents.*`, `api.*`.
+- **Dashboard:** Next.js (App Router), TypeScript, Tailwind. Proxy to backend via `/api/backend/*` → `http://localhost:8000/*`.
+- **Outcome-based:** Tie engagements, findings, and runbooks to measurable outcomes (e.g. cost saved, waste reduced). Link agent outputs to baseline vs. target vs. realized.
+- **Security:** Per-engagement/tenant data isolation in RAG; no PII in vector store; audit all agent inputs/outputs and retrievals.

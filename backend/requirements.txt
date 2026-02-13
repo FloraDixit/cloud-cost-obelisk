@@ -1,0 +1,29 @@
+# ConsultAI Backend — Python 3.11+
+# API
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Agents & LLM
+openai>=1.12.0
+anthropic>=0.18.0
+
+# RAG & embeddings
+chromadb>=0.4.22
+sentence-transformers>=2.2.2
+langchain-core>=0.1.0
+langchain-openai>=0.0.5
+
+# Ingestion: PDF & CSV
+pypdf>=4.0.0
+pandas>=2.0.0
+
+# Data & validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Async & utilities
+httpx>=0.26.0
+structlog>=24.1.0
+
+# Optional: heavier vector store
+# qdrant-client>=1.7.0

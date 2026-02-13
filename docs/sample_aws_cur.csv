@@ -1,0 +1,8 @@
+lineItem/LineItemType,lineItem/UsageType,lineItem/UnblendedCost,lineItem/UsageAmount,lineItem/ResourceId,product/ProductCode
+Usage,EBS:VolumeUsage.gp2,15.20,120,vol-0123456789abcdef0,AmazonEC2
+Usage,EBS:VolumeUsage.gp2,8.50,80,,AmazonEC2
+Usage,BoxUsage:db.r5.large,420.00,720,db-ABCDEFGH,AmazonRDS
+Usage,RDS:RunningHours,380.00,720,,AmazonRDS
+Usage,AmazonS3-Storage,45.00,1000,,AmazonS3
+Usage,AmazonS3-Requests-Tier1,2.10,50000,,AmazonS3
+Usage,BoxUsage:t3.medium,180.00,720,,AmazonEC2

@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --obelisk-bg: #0f172a;
+  --obelisk-surface: #1e293b;
+  --obelisk-accent: #0ea5e9;
+  --obelisk-muted: #64748b;
+}
+
+body {
+  @apply bg-obelisk-dark text-slate-100 antialiased;
+}
